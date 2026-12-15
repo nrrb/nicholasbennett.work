@@ -1,6 +1,6 @@
 # Nicholas Bennett
 
-Single-page Technical Customer Success website built with Vue 3, Tailwind CSS, and Vite SSG.
+Single-page Product Support Engineer website built with Vue 3, Tailwind CSS, and Vite SSG.
 
 ## Development
 

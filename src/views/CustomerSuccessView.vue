@@ -14,7 +14,7 @@ const navigation = [
   { label: 'Contact', id: 'contact' },
 ]
 const metrics = [
-  { value: 'Nearly two decades', label: 'Helping customers succeed', detail: 'Customer-facing experience spanning technical support, software, retail, and service.' },
+  { value: 'Nearly two decades', label: 'Helping people when technology gets in the way', detail: 'Customer-facing experience spanning technical support, software, retail, and service.' },
   { value: 'Engineering depth', label: 'Customer advocacy backed by technical fluency', detail: 'Hands-on experience building software, tracing problems through code and data, and working with engineering to resolve them.' },
   { value: 'Thousands of people', label: 'Different roles. Individual attention.', detail: 'Supported 300 faculty, 400 staff, and thousands of MBA and PhD students over the years at Kellogg.' },
 ]
@@ -43,7 +43,7 @@ const cases = [
 ]
 const skills = [
   { label: 'Technical fluency', title: 'I can get to the root of it.', description: 'I follow symptoms through APIs, logs, and code, then work with engineering on a clear next step.', badges: ['Cybersecurity & SaaS', 'API troubleshooting', 'Python & JavaScript', 'SQL & data investigation', 'AWS & Linux', 'Salesforce investigation', 'ServiceNow implementation'] },
-  { label: 'Customer enablement', title: 'I make the next step understandable.', description: 'I adapt to the person’s goals and technical comfort, explain the plan, and communicate early when something changes.', badges: ['Stakeholder communication', 'Needs discovery', 'Escalation coordination', 'Reproduction & documentation', 'Customer validation', 'CS–engineering collaboration', 'User education'] },
+  { label: 'Customer communication', title: 'I make the next step understandable.', description: 'I adapt to the person’s goals and technical comfort, explain the plan, and communicate early when something changes.', badges: ['Stakeholder communication', 'Needs discovery', 'Escalation coordination', 'Reproduction & documentation', 'Customer validation', 'Support–engineering collaboration', 'User education'] },
   { label: 'AI tools and integration', title: 'I build with AI.', description: 'Extensive professional and personal experience with Claude Code and OpenAI Codex, plus hands-on experience integrating AI APIs into applications.', badges: ['Claude Code', 'OpenAI Codex', 'AI API integration', 'Rapid prototyping'] },
   { label: 'Research data', title: 'Make complex data usable.', description: 'At Northwestern’s SONIC research lab, I partnered with a postdoctoral researcher on an ETL pipeline for hundreds of millions of Chinese MMORPG records. I resolved Chinese character-encoding issues while processing a terabyte-scale database into formats researchers could use.', badges: ['ETL pipelines', 'Character encoding', 'Terabyte-scale data'] },
 ]
@@ -63,12 +63,12 @@ function scrollToSection(event, id) {
   target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' })
 }
 useHead({
-  title: 'Nicholas Bennett | Technical Customer Success',
+  title: 'Nicholas Bennett | Product Support Engineer',
   link: [{ rel: 'canonical', href: 'https://nicholasbennett.work/' }],
   meta: [
-    { name: 'description', content: 'Nicholas Bennett brings nearly two decades of customer-facing experience and software engineering depth to Technical Customer Success. Explore examples of advocacy, problem solving, and follow-through.' },
+    { name: 'description', content: 'Nicholas Bennett brings nearly two decades of customer-facing experience and software engineering depth to product support. Explore examples of advocacy, problem solving, and follow-through.' },
     { name: 'robots', content: 'index, follow' },
-    { property: 'og:title', content: 'Nicholas Bennett | Technical Customer Success' },
+    { property: 'og:title', content: 'Nicholas Bennett | Product Support Engineer' },
     { property: 'og:image', content: 'https://nicholasbennett.work/portrait-share.jpg' },
   ],
 })
@@ -89,7 +89,7 @@ useHead({
     <main id="main">
       <section aria-labelledby="hero-title" class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-x-12 gap-y-8 px-6 pt-6 pb-16 lg:grid-cols-[1.3fr_1fr] lg:gap-y-0 lg:px-8 lg:py-24">
         <div class="lg:self-end">
-          <p class="mb-0 lg:mb-6 inline-flex rounded-full border border-solid border-electric-100 bg-electric-50 px-3 py-2 text-xs font-semibold leading-relaxed text-electric-700 sm:text-sm">Technical Customer Success | SaaS & Cybersecurity</p>
+          <p class="mb-0 lg:mb-6 inline-flex rounded-full border border-solid border-electric-100 bg-electric-50 px-3 py-2 text-xs font-semibold leading-relaxed text-electric-700 sm:text-sm">Product Support Engineer | SaaS & Cybersecurity</p>
 
         </div>
         <figure class="m-0 w-full max-w-md justify-self-center lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:justify-self-end">
@@ -98,7 +98,7 @@ useHead({
         </figure>
         <div class="lg:col-start-1 lg:row-start-2 lg:self-start">
           <h1 id="hero-title" class="m-0 text-4xl font-semibold leading-[1.08] tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">Technical depth.<br /><span class="text-electric-600">A customer’s advocate.</span></h1>
-          <p class="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">I’ve built customer-facing software and helped people through the moments when technology lets them down. Now I’m bringing that engineering depth into Customer Success to help customers understand the product, overcome obstacles, and thrive with it.</p>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">I’ve built customer-facing software and helped people through the moments when technology lets them down. I use that engineering depth to find the root of the problem, own it through resolution, and keep the customer informed until it’s fixed.</p>
           <div class="mt-8 flex flex-wrap gap-3">
             <a href="#case-studies" @click="scrollToSection($event, 'case-studies')" class="inline-flex min-h-12 items-center gap-3 rounded-lg bg-electric-600 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-electric-700">View Case Studies <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m7 10 5 5 5-5M12 4v11" /></svg></a>
           </div>
@@ -119,7 +119,7 @@ useHead({
         <div><p class="mb-4 text-xs font-bold uppercase tracking-widest text-electric-700">About</p><h2 id="about-title" class="m-0 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">The work starts with<br />the person using it.</h2></div>
         <div class="flex flex-col gap-6 text-base leading-relaxed text-slate-600">
           <p>I put myself in the customer’s shoes. I want to understand what matters to them, explain the next step in their language, and make it easier to get back to their work.</p>
-          <p>Customer Success is a deliberate choice. Empathy is the skill I most enjoy practicing, followed by problem solving. I want to bring both to lasting customer relationships, backed by the technical depth to work closely with engineering.</p>
+          <p>Product support is a deliberate choice, not a fallback. It’s the thread through my work at Kellogg, Pear, and CyberMaxx. Empathy is the skill I most enjoy practicing, followed by problem solving. Support puts both to work every day, backed by the technical depth to work closely with engineering.</p>
           <p>I don’t like to sit idle. I’m always spotting inefficiencies, testing ideas, and turning successful experiments into tools people can depend on. When the evidence points toward a better solution, I change direction.</p>
         </div>
       </section>
@@ -143,7 +143,7 @@ useHead({
         <div class="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3"><article v-for="(step, index) in approach" :key="step.title"><p class="text-sm font-semibold text-electric-600">0{{ index + 1 }}</p><h3 class="mb-3 mt-3 text-lg font-semibold text-slate-900">{{ step.title }}</h3><p class="text-sm leading-7 text-slate-600">{{ step.text }}</p></article></div>
       </section>
 
-      <section id="contact" tabindex="-1" aria-labelledby="contact-title" class="scroll-mt-40 border-t border-solid border-slate-200 bg-white px-6 py-16 md:scroll-mt-24 lg:px-8 lg:py-24"><div class="mx-auto max-w-3xl text-center"><p class="mb-4 text-xs font-bold uppercase tracking-widest text-electric-700">Let’s talk</p><h2 id="contact-title" class="m-0 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">What do you wish were easier for your customers?</h2><p class="mt-5 text-lg leading-relaxed text-slate-600">I’m looking for a Technical Customer Success role where I can turn deep product understanding into dependable relationships. Let’s talk about how I could help.</p><div class="mt-8 flex flex-wrap items-center justify-center gap-4"><a :href="`mailto:${contact.email}`" class="inline-flex min-h-12 items-center rounded-lg bg-electric-600 px-6 py-3 text-sm font-semibold text-white hover:bg-electric-700">Email Nicholas</a><a :href="contact.linkedin" class="inline-flex min-h-12 items-center px-4 text-sm font-semibold text-slate-700 underline underline-offset-4 hover:text-electric-700">LinkedIn</a><a :href="contact.github" class="inline-flex min-h-12 items-center px-4 text-sm font-semibold text-slate-700 underline underline-offset-4 hover:text-electric-700">GitHub</a></div></div></section>
+      <section id="contact" tabindex="-1" aria-labelledby="contact-title" class="scroll-mt-40 border-t border-solid border-slate-200 bg-white px-6 py-16 md:scroll-mt-24 lg:px-8 lg:py-24"><div class="mx-auto max-w-3xl text-center"><p class="mb-4 text-xs font-bold uppercase tracking-widest text-electric-700">Let’s talk</p><h2 id="contact-title" class="m-0 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">What do you wish were easier for your customers?</h2><p class="mt-5 text-lg leading-relaxed text-slate-600">I’m looking for a Product Support Engineer role where I can learn the product deeply, trace problems to the root, and see customers through to a fix. Let’s talk about how I could help.</p><div class="mt-8 flex flex-wrap items-center justify-center gap-4"><a :href="`mailto:${contact.email}`" class="inline-flex min-h-12 items-center rounded-lg bg-electric-600 px-6 py-3 text-sm font-semibold text-white hover:bg-electric-700">Email Nicholas</a><a :href="contact.linkedin" class="inline-flex min-h-12 items-center px-4 text-sm font-semibold text-slate-700 underline underline-offset-4 hover:text-electric-700">LinkedIn</a><a :href="contact.github" class="inline-flex min-h-12 items-center px-4 text-sm font-semibold text-slate-700 underline underline-offset-4 hover:text-electric-700">GitHub</a></div></div></section>
     </main>
     <footer class="border-t border-solid border-slate-200 bg-white px-6 py-6"><div class="mx-auto flex max-w-6xl flex-col justify-between gap-3 text-xs text-slate-500 sm:flex-row"><span>Nicholas Bennett · Baltimore, MD</span><a :href="`mailto:${contact.email}`" class="break-all hover:text-electric-700">{{ contact.email }}</a></div></footer>
   </div>
