@@ -79,7 +79,7 @@ useHead({
       <p class="kicker">SDR and BDR for B2B SaaS and services</p>
       <h1 id="name" class="name">Nicholas Bennett</h1>
       <p class="headline">4,379 Uber riders rated me 4.99. Your prospects are next.</p>
-      <p class="blurb">I’m a software engineer who’d rather be talking to people. I’ll learn your product down to the API, open doors with real curiosity, and make you look great for hiring me.</p>
+      <p class="blurb">I’m a software engineer who’d rather be talking to people. I’ll learn your product down to the code, open doors with real curiosity, and make you look great for hiring me.</p>
 
       <ul class="specs" aria-label="At a glance">
         <li v-for="s in specs" :key="s.value"><strong>{{ s.value }}</strong><span>{{ s.label }}</span></li>
