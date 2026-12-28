@@ -22,7 +22,7 @@ const facts = [
   { text: 'Kellogg faculty asked for me by name, for 16 years, even when they left for Harvard.' },
   { text: 'I make friends with strangers by showing them hidden iPhone settings.' },
   { text: 'One of my GitHub repos has 498 stars.' },
-  { text: 'I learned C at 13, Python at 29 and Node.js at 40.' },
+  { text: 'I learned C at 13, Python at 29, and Node.js at 40.' },
   { text: 'I’ve run two recurring public meetups in Baltimore to build community.' },
   { text: 'I’ve co-authored two peer-reviewed research papers on social network analysis.' },
   { text: 'I held the school record for rope climb when I was 11.' },
@@ -47,7 +47,7 @@ onMounted(restart)
 onBeforeUnmount(() => clearInterval(timer))
 
 const title = 'Nicholas Bennett | SDR for B2B SaaS and Services'
-const description = 'Software engineer turned SDR. 4,379 Uber riders rated me 4.99. I’ll learn your product, start real conversations and make you look great for hiring me.'
+const description = 'Software engineer turned SDR. 4,379 Uber riders rated me 4.99. I’ll learn your product, start real conversations, and make you look great for hiring me.'
 useHead({
   title,
   link: [{ rel: 'canonical', href: 'https://nicholasbennett.work/' }],
