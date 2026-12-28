@@ -13,14 +13,14 @@ const specs = [
 ]
 
 const facts = [
-  'I’m 6’6” with tattoos, so people expect intimidating. They get goofy.',
-  'Uber riders kept asking to buy the Subaru I drove. It wasn’t for sale.',
-  'I’ve practiced rejection therapy: asking strangers for stuff to hear no.',
-  'I used to DJ hard techno and schranz as SIRVIX. Still dancing.',
-  'Trader Joe’s customers went back for whatever I raved about at checkout.',
-  'When API mocking tools let me down, I built my own.',
-  'Kellogg faculty asked for me by name. For 16 years.',
-  'I can’t stop showing strangers hidden iPhone settings.',
+  { text: 'I’m 6’6” with tattoos, so people expect intimidating. They get friendly and goofy.' },
+  { text: 'Uber riders kept asking to buy the Subaru I drove. So I became a Subaru car salesman.' },
+  { text: 'I’ve practiced rejection therapy: asking strangers for stuff until “no” lost its edge.' },
+  { text: 'I’ve DJed techno in public and made people’s nights.' },
+  { text: 'Trader Joe’s customers bought whatever I raved about, and I got a 5-star Google review naming me in my first 3 weeks.' },
+  { text: 'I cloned Tinder for fun to show off my portfolio:', link: 'bigfriendlyfunction.com', href: 'https://bigfriendlyfunction.com' },
+  { text: 'Kellogg faculty asked for me by name, for 16 years, even when they left for Harvard.' },
+  { text: 'I make friends with strangers by showing them hidden iPhone settings.' },
 ]
 
 const index = ref(0)
@@ -35,7 +35,7 @@ function shuffle() {
 function restart() {
   clearInterval(timer)
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-  timer = setInterval(nextFact, 6000)
+  timer = setInterval(nextFact, 7000)
 }
 onMounted(restart)
 onBeforeUnmount(() => clearInterval(timer))
@@ -88,7 +88,7 @@ useHead({
       <div class="fact">
         <p class="fact-label">Fun fact {{ index + 1 }} of {{ facts.length }}</p>
         <p class="fact-text" aria-live="polite">
-          <Transition name="fade" mode="out-in"><span :key="index">{{ facts[index] }}</span></Transition>
+          <Transition name="fade" mode="out-in"><span :key="index">{{ facts[index].text }}<template v-if="facts[index].link"> <a class="fact-link" :href="facts[index].href" target="_blank" rel="noopener">{{ facts[index].link }}</a></template></span></Transition>
         </p>
         <button type="button" class="shuffle" @click="shuffle" aria-label="Show another fun fact">Another</button>
       </div>
@@ -160,7 +160,8 @@ useHead({
   display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 12px;
 }
 .fact-label { grid-column: 1 / -1; font-size: 13px; font-weight: 600; color: var(--accent-ink); }
-.fact-text { font-size: 15px; line-height: 1.4; min-height: 2.8em; display: flex; align-items: center; }
+.fact-text { font-size: 15px; line-height: 1.4; min-height: 4.2em; display: flex; align-items: center; }
+.fact-link { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .shuffle {
   font: inherit; font-weight: 600; font-size: 14px; cursor: pointer;
   border: 0; border-radius: 999px; padding: 10px 14px; min-height: 44px;
@@ -195,7 +196,7 @@ useHead({
   .link { font-size: 14.5px; }
   .fact { margin-top: 12px; padding: 8px 12px; gap: 2px 10px; }
   .fact-label { font-size: 12px; }
-  .fact-text { font-size: 13.5px; }
+  .fact-text { font-size: 13.5px; min-height: 5.6em; }
   .shuffle { padding: 8px 12px; font-size: 13px; }
 }
 
