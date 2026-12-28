@@ -128,11 +128,16 @@ useHead({
 .sticker {
   position: absolute; top: 18px; right: -14px;
   display: grid; place-items: center; text-align: center;
-  width: 96px; height: 96px; border-radius: 50%;
-  background: var(--sun); color: var(--ink);
+  width: 104px; height: 104px;
+  color: var(--ink);
   font-family: var(--font-display); font-weight: 800; font-size: 15px; line-height: 1.05;
   transform: rotate(12deg);
-  box-shadow: 0 8px 20px -8px rgba(27, 24, 48, 0.5);
+  filter: drop-shadow(0 6px 10px rgba(27, 24, 48, 0.35));
+}
+.sticker::before {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background: var(--sun);
+  clip-path: polygon(50.0% 0.0%, 55.4% 9.4%, 62.9% 1.7%, 65.7% 12.1%, 75.0% 6.7%, 75.0% 17.5%, 85.4% 14.6%, 82.5% 25.0%, 93.3% 25.0%, 87.9% 34.3%, 98.3% 37.1%, 90.6% 44.6%, 100.0% 50.0%, 90.6% 55.4%, 98.3% 62.9%, 87.9% 65.7%, 93.3% 75.0%, 82.5% 75.0%, 85.4% 85.4%, 75.0% 82.5%, 75.0% 93.3%, 65.7% 87.9%, 62.9% 98.3%, 55.4% 90.6%, 50.0% 100.0%, 44.6% 90.6%, 37.1% 98.3%, 34.3% 87.9%, 25.0% 93.3%, 25.0% 82.5%, 14.6% 85.4%, 17.5% 75.0%, 6.7% 75.0%, 12.1% 65.7%, 1.7% 62.9%, 9.4% 55.4%, 0.0% 50.0%, 9.4% 44.6%, 1.7% 37.1%, 12.1% 34.3%, 6.7% 25.0%, 17.5% 25.0%, 14.6% 14.6%, 25.0% 17.5%, 25.0% 6.7%, 34.3% 12.1%, 37.1% 1.7%, 44.6% 9.4%);
 }
 
 .kicker { font-size: 15px; font-weight: 600; color: var(--accent-ink); }
@@ -186,7 +191,7 @@ useHead({
   }
   .shot { grid-column: 1; grid-row: 1 / span 3; align-self: center; }
   .shot img { border-radius: 16px; max-height: none; }
-  .sticker { width: 46px; height: 46px; font-size: 8.5px; top: -10px; right: -12px; }
+  .sticker { width: 52px; height: 52px; font-size: 8.5px; top: -12px; right: -14px; }
   .pitch { display: contents; }
   .kicker { grid-column: 2; grid-row: 1; font-size: 12.5px; }
   .name { grid-column: 2; grid-row: 2; font-size: 15px; margin-top: 2px; }
