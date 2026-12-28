@@ -14,7 +14,7 @@ const specs = [
 
 const facts = [
   { text: 'I’m 6’6” with tattoos, so people expect intimidating. They get friendly and goofy.' },
-  { text: 'Uber riders kept asking to buy the Subaru I drove. So I became a Subaru car salesman.' },
+  { text: 'Uber riders kept asking to buy my Subaru. So I became a Subaru car salesman.' },
   { text: 'I’ve practiced rejection therapy: asking strangers for stuff until “no” lost its edge.' },
   { text: 'I’ve DJed techno in public and made people’s nights.' },
   { text: 'Trader Joe’s customers bought whatever I raved about, and I got a 5-star Google review naming me in my first 3 weeks.' },
