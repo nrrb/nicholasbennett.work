@@ -14,11 +14,11 @@ const specs = [
 
 const facts = [
   'I’m 6’6” with tattoos, so people expect intimidating. They get goofy.',
-  'Uber riders kept asking how to buy the Subaru I drove. It wasn’t for sale.',
-  'I did rejection therapy on purpose: asking strangers for things just to hear no.',
-  'I used to DJ hard techno and schranz as SIRVIX. I still dance at the shows.',
-  'At Trader Joe’s, customers went back for whatever I recommended at checkout.',
-  'When API mocking tools let me down, I built my own in Python and JavaScript.',
+  'Uber riders kept asking to buy the Subaru I drove. It wasn’t for sale.',
+  'I’ve practiced rejection therapy: asking strangers for stuff to hear no.',
+  'I used to DJ hard techno and schranz as SIRVIX. Still dancing.',
+  'Trader Joe’s customers went back for whatever I raved about at checkout.',
+  'When API mocking tools let me down, I built my own.',
   'Kellogg faculty asked for me by name. For 16 years.',
   'I can’t stop showing strangers hidden iPhone settings.',
 ]
@@ -133,17 +133,17 @@ useHead({
 .name { font-family: var(--font-display); font-weight: 700; font-size: 18px; margin-top: 10px; color: var(--ink-3); }
 .headline {
   font-family: var(--font-display); font-weight: 800;
-  font-size: clamp(32px, 4.4vw, 54px); line-height: 1.02; letter-spacing: -0.02em;
+  font-size: clamp(30px, min(4.4vw, 6.4vh), 54px); line-height: 1.02; letter-spacing: -0.02em;
   margin-top: 6px;
 }
-.blurb { margin-top: 16px; font-size: clamp(16px, 1.35vw, 18px); line-height: 1.5; color: var(--ink-2); max-width: 34em; }
+.blurb { margin-top: clamp(10px, 2vh, 16px); font-size: clamp(16px, 1.35vw, 18px); line-height: 1.5; color: var(--ink-2); max-width: 34em; }
 
-.specs { list-style: none; padding: 0; margin: 22px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.specs { list-style: none; padding: 0; margin: clamp(12px, 2.6vh, 22px) 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .specs li { background: var(--surface); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
 .specs strong { font-family: var(--font-display); font-weight: 800; font-size: 22px; line-height: 1.1; }
 .specs span { font-size: 13px; line-height: 1.3; color: var(--ink-3); }
 
-.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 22px; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: clamp(12px, 2.6vh, 22px); }
 .btn {
   display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px;
   border-radius: 999px; font-weight: 600; font-size: 16px;
@@ -155,7 +155,7 @@ useHead({
 .link { font-weight: 600; text-decoration: underline; text-underline-offset: 4px; min-height: 44px; display: inline-flex; align-items: center; }
 
 .fact {
-  margin-top: 22px; padding: 14px 16px; border-radius: 16px;
+  margin-top: clamp(12px, 2.6vh, 22px); padding: 14px 16px; border-radius: 16px;
   background: var(--surface); border: 2px dashed rgba(27, 24, 48, 0.18);
   display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 12px;
 }
@@ -173,30 +173,30 @@ useHead({
 
 @media (max-width: 760px) {
   .sdr {
-    grid-template-columns: 112px 1fr;
+    grid-template-columns: 84px 1fr;
     align-items: start; align-content: center;
-    gap: 0 16px; padding: 18px 18px 20px;
+    gap: 0 14px; padding: 14px 16px 16px;
   }
-  .shot { grid-column: 1; grid-row: 1 / span 3; }
-  .shot img { border-radius: 20px; max-height: none; }
-  .sticker { width: 58px; height: 58px; font-size: 10px; top: -8px; right: -12px; }
+  .shot { grid-column: 1; grid-row: 1 / span 3; align-self: center; }
+  .shot img { border-radius: 16px; max-height: none; }
+  .sticker { width: 46px; height: 46px; font-size: 8.5px; top: -10px; right: -12px; }
   .pitch { display: contents; }
-  .kicker { grid-column: 2; grid-row: 1; }
-  .name { grid-column: 2; grid-row: 2; }
-  .headline { grid-column: 2; grid-row: 3; }
-  .kicker { font-size: 13px; margin-top: 2px; }
-  .name { font-size: 16px; margin-top: 6px; }
-  .headline { font-size: clamp(22px, 6.4vw, 28px); }
+  .kicker { grid-column: 2; grid-row: 1; font-size: 12.5px; }
+  .name { grid-column: 2; grid-row: 2; font-size: 15px; margin-top: 2px; }
+  .headline { grid-column: 2; grid-row: 3; font-size: clamp(20px, 5.9vw, 26px); margin-top: 2px; }
   .blurb, .specs, .cta, .fact { grid-column: 1 / -1; }
-  .blurb { font-size: 15px; margin-top: 14px; }
-  .specs { margin-top: 12px; gap: 8px; }
-  .specs li { padding: 9px 10px; border-radius: 12px; }
-  .specs strong { font-size: 17px; }
-  .specs span { font-size: 11.5px; }
-  .cta { margin-top: 14px; gap: 8px 12px; }
-  .btn { min-height: 46px; padding: 0 18px; font-size: 15px; }
-  .fact { margin-top: 14px; padding: 10px 12px; }
-  .fact-text { font-size: 14px; }
+  .blurb { font-size: 14.5px; line-height: 1.45; margin-top: 12px; }
+  .specs { margin-top: 10px; gap: 6px; }
+  .specs li { padding: 8px 9px; border-radius: 12px; }
+  .specs strong { font-size: 16px; }
+  .specs span { font-size: 11.5px; line-height: 1.25; }
+  .cta { margin-top: 12px; gap: 8px 10px; }
+  .btn { min-height: 44px; padding: 0 16px; font-size: 14.5px; }
+  .link { font-size: 14.5px; }
+  .fact { margin-top: 12px; padding: 8px 12px; gap: 2px 10px; }
+  .fact-label { font-size: 12px; }
+  .fact-text { font-size: 13.5px; }
+  .shuffle { padding: 8px 12px; font-size: 13px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
