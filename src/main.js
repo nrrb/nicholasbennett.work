@@ -3,6 +3,6 @@ import App from './App.vue'
 import './styles.css'
 
 export const routes = [
-  { path: '/', component: () => import('./views/CustomerSuccessView.vue') },
+  { path: '/', component: () => import('./views/SdrView.vue') },
 ]
 export const createApp = ViteSSG(App, { routes })
