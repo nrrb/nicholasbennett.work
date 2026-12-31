@@ -3,17 +3,18 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useHead } from '@unhead/vue'
 
 const email = 'nicholas@nicholasbennett.work'
-const resume = '/resumes/Nicholas_Bennett_SDR_Resume.pdf'
+const resume = '/resumes/Nicholas_Bennett_CSM_Resume_Nov2026.pdf'
 const linkedin = 'https://www.linkedin.com/in/nicholasrrbennett/'
 
 const specs = [
   { value: '16 yrs', label: 'advising Northwestern faculty' },
   { value: '1.5 yrs', label: 'shipping software at a security company' },
-  { value: '0', label: 'fear of hearing no' },
+  { value: '4.99', label: 'rating from 4,379 Uber riders' },
 ]
 
 const facts = [
   { text: 'I’m 6’6” with tattoos, so people expect intimidating. They get friendly and goofy.' },
+  { text: 'Three professors wanted a $20K workstation. I asked what happens when the power goes out. They went with the cloud.' },
   { text: 'Uber riders kept asking to buy my Subaru. So I became a Subaru car salesman.' },
   { text: 'I’ve practiced rejection therapy: asking strangers for stuff until “no” lost its edge.' },
   { text: 'I’ve DJed techno in public and made people’s nights.' },
@@ -46,8 +47,8 @@ function restart() {
 onMounted(restart)
 onBeforeUnmount(() => clearInterval(timer))
 
-const title = 'Nicholas Bennett | SDR for B2B SaaS and Services'
-const description = 'Software engineer turned SDR. 4,379 Uber riders rated me 4.99. I’ll learn your product, start real conversations, and make you look great for hiring me.'
+const title = 'Nicholas Bennett | Technical Customer Success & Solutions'
+const description = 'Software engineer by trade, customer advocate by nature. 16 years advising Northwestern faculty, then building software at a security company. I’ll learn your product down to the code.'
 useHead({
   title,
   link: [{ rel: 'canonical', href: 'https://nicholasbennett.work/' }],
@@ -63,7 +64,7 @@ useHead({
 </script>
 
 <template>
-  <main class="sdr">
+  <main class="home">
     <figure class="shot">
       <img
         src="/portrait.webp"
@@ -76,10 +77,10 @@ useHead({
     </figure>
 
     <section class="pitch" aria-labelledby="name">
-      <p class="kicker">SDR and BDR for B2B SaaS and services</p>
+      <p class="kicker">Technical Customer Success &amp; Solutions Consulting</p>
       <h1 id="name" class="name">Nicholas Bennett</h1>
-      <p class="headline">4,379 Uber riders rated me 4.99. Your prospects are next.</p>
-      <p class="blurb">I’m a software engineer who’d rather be talking to people. I’ll learn your product down to the code, open doors with real curiosity, and make you look great for hiring me.</p>
+      <p class="headline">Speaks engineer. Thinks customer.</p>
+      <p class="blurb">I’m a software engineer who’d rather be talking to your customers. I’ll learn your product down to the code, ask what they’re really trying to do, and help them get there.</p>
 
       <ul class="specs" aria-label="At a glance">
         <li v-for="s in specs" :key="s.value"><strong>{{ s.value }}</strong><span>{{ s.label }}</span></li>
@@ -103,7 +104,7 @@ useHead({
 </template>
 
 <style scoped>
-.sdr {
+.home {
   --accent: #ff5a36;
   --accent-ink: #b8321a;
   --sun: #ffd23f;
@@ -184,7 +185,7 @@ useHead({
 .fade-enter-from, .fade-leave-to { opacity: 0; }
 
 @media (max-width: 760px) {
-  .sdr {
+  .home {
     grid-template-columns: 84px 1fr;
     align-items: start; align-content: center;
     gap: 0 14px; padding: 14px 16px 16px;
