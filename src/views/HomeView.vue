@@ -3,7 +3,7 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useHead } from '@unhead/vue'
 
 const email = 'nicholas@nicholasbennett.work'
-const resume = '/resumes/Nicholas_Bennett_CSM_Resume_Nov2026.pdf'
+const resume = '/resumes/Nicholas_Bennett_Resume_Technical_Customer_Success.pdf'
 const linkedin = 'https://www.linkedin.com/in/nicholasrrbennett/'
 
 const specs = [
